@@ -1,0 +1,6 @@
+{
+  "name": "ShopMind AI",
+  "description": "An AI-powered shopping assistant that uses RAG (Retrieval Augmented Generation) to help you find products by describing them in natural language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

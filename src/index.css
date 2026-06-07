@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@theme {
+  --color-bg-base: #080808;
+  --color-bg-surface: #111111;
+  --color-bg-elevated: #1A1A1A;
+  --color-bg-hover: #222222;
+  --color-bg-input: #141414;
+
+  --color-gold-primary: #C9A832;
+  --color-gold-bright: #E8C840;
+  --color-gold-deep: #8B7420;
+
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A0A0A0;
+  --color-text-muted: #555555;
+  --color-text-accent: #C9A832;
+
+  --color-border-subtle: #1E1E1E;
+  --color-border-medium: #2A2A2A;
+  --color-border-strong: #3A3A3A;
+  --color-border-accent: #C9A832;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Base custom styles */
+body {
+  background-color: #080808;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+}
+
+/* Golden Orb Animating Glowing Glow */
+@keyframes orbFloat {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    filter: drop-shadow(0 0 35px rgba(201, 168, 50, 0.2));
+  }
+  50% {
+    transform: translateY(-12px) scale(1.02);
+    filter: drop-shadow(0 0 50px rgba(201, 168, 50, 0.45));
+  }
+}
+
+.golden-orb-anim {
+  animation: orbFloat 6s ease-in-out infinite;
+}
+
+/* Custom fine scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A832;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
